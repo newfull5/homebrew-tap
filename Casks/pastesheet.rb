@@ -1,11 +1,18 @@
 cask "pastesheet" do
-  version "0.3.0"
-  sha256 "5eebc5ea86b0c7c33f0154d26ec6757865f85c0a86510d918dce65e51065b631"
+  version "0.6.10"
+  sha256 "d9bd0cb4932b5b2e1775b8eeda3d7897c24752d9b7afd07af44430f69f882dad"
 
   url "https://github.com/newfull5/PasteSheet/releases/download/v#{version}/PasteSheet_#{version}_universal.dmg"
   name "PasteSheet"
   desc "Smart Clipboard Manager with Folder Organization"
   homepage "https://github.com/newfull5/PasteSheet"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  auto_updates true
 
   app "PasteSheet.app"
 
